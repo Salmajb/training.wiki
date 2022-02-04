@@ -1,4 +1,5 @@
-Welcome to the training wiki!
+[writing in github](*writing-in-github)
+
 # writing in github
 ## Learn Bullet Points
 
@@ -27,3 +28,11 @@ how to upload image
 [content writer](https://www.udemy.com/topic/content-writing/)
 
 [technical writer](https://www.henryharvin.com/ppc3/technical-writing-course?gclid=Cj0KCQiAuvOPBhDXARIsAKzLQ8H0M1-SwdfFUjhUm-yDIifEiGJyQYCHs769NXzqcIidewH9NhUeMCgaAsIBEALw_wcB)
+
+## how to create Table
+
+S.No | Name | Grade
+---|---|---
+1|salma|A
+2|arshad|B
+
