@@ -2,17 +2,19 @@
 
 [unordered list](*unordered-list)
 
+[ordered list](*ordered-list)
+
 # writing in github
 ## Learn Bullet Points
 
-# ordered list
+## ordered list
 
 1. bullet points 
 1. table 
 1. table of content 
 1. image
 
-unordered list
+## unordered list
 
 * bullet points 
 * table 
