@@ -4,7 +4,7 @@
 
 ## Learn Bullet Points
 
-## ordered list
+ordered list
 
 1. bullet points 
 1. table 
