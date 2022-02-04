@@ -1,5 +1,5 @@
 Welcome to the training wiki!
-# Creating blog on Word Press
+# writing in github
 ## Learn Bullet Points
 
 ordered list
@@ -18,6 +18,8 @@ unordered list
 
 how to upload image
 
+![flower](https://github.com/Salmajb/training/blob/main/Chrysanthemum.jpg)
 
+![sunset](https://media.istockphoto.com/photos/beautiful-sunset-over-the-tropical-sea-picture-id1172427455?s=612x612)
 
 
