@@ -1,6 +1,6 @@
 [writing in github](*writing-in-github)
 
-[ordered list](ordered-list)
+[ordered list](*ordered-list)
 
 # writing in github
 ## Learn Bullet Points
