@@ -1,10 +1,6 @@
-[writing in github](*writing-in-github)
-
-[unordered list](*unordered-list)
-
-[ordered list](*ordered-list)
 
 # writing in github
+
 ## Learn Bullet Points
 
 ## ordered list
@@ -39,4 +35,11 @@ S.No | Name | Grade
 ---|---|---
 1|salma|A
 2|arshad|B
+
+[writing in github](*writing-in-github)
+
+[unordered list](*unordered-list)
+
+[ordered list](*ordered-list)
+
 
