@@ -25,3 +25,5 @@ how to upload image
 ## hyperlinks                                  
 
 [content writer](https://www.udemy.com/topic/content-writing/)
+
+[technical writer](https://www.henryharvin.com/ppc3/technical-writing-course?gclid=Cj0KCQiAuvOPBhDXARIsAKzLQ8H0M1-SwdfFUjhUm-yDIifEiGJyQYCHs769NXzqcIidewH9NhUeMCgaAsIBEALw_wcB)
